@@ -1,25 +1,20 @@
 # 🎓 ScholarGuide AI
-
 ### Your Smarter Path to Scholarship Discovery
 
-\<p align="center">   A student-focused platform simplifying scholarship discovery, eligibility understanding, document preparation, and application tracking. \</p>
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/Hackathon-HyperLearningTech-006BDF?style=for-the-badge](https://img.shields.io/badge/Hackathon-HyperLearningTech-006BDF?style=for-the-badge)" alt="HyperLearningTech"/>   \<img src="[https://img.shields.io/badge/Problem_Statement-HLT--WEB--16-0A1B49?style=for-the-badge](https://img.shields.io/badge/Problem_Statement-HLT--WEB--16-0A1B49?style=for-the-badge)" alt="Problem Statement HLT-WEB-16"/>   \<img src="[https://img.shields.io/badge/Team-AIchemist-6C63FF?style=for-the-badge](https://img.shields.io/badge/Team-AIchemist-6C63FF?style=for-the-badge)" alt="Team AIchemist"/> \</p>
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/Frontend-HTML%20%7C%20CSS%20%7C%20JavaScript-006BDF?style=flat-square](https://img.shields.io/badge/Frontend-HTML%20%7C%20CSS%20%7C%20JavaScript-006BDF?style=flat-square)"/>   \<img src="[https://img.shields.io/badge/Backend-Supabase-3FCF8E?style=flat-square](https://img.shields.io/badge/Backend-Supabase-3FCF8E?style=flat-square)"/>   \<img src="[https://img.shields.io/badge/Project-Hackathon%20Prototype-6C63FF?style=flat-square](https://img.shields.io/badge/Project-Hackathon%20Prototype-6C63FF?style=flat-square)"/> \</p>
+A student-focused platform simplifying scholarship discovery, eligibility understanding, document preparation, and application tracking.
 
 ---
 
 ## 🏆 Hackathon Information
 
-| Detail               | Information                            |
-| -------------------- | -------------------------------------- |
-| Hackathon            | HyperLearningTech                      |
-| Problem Statement ID | HLT-WEB-16                             |
-| Project Name         | ScholarGuide AI                        |
-| Team Name            | AIchemist                              |
-| Domain               | Education Technology / Student Support |
-| Project Type         | Web Application                        |
+| Detail | Information |
+|---|---|
+| Hackathon | HyperLearningTech |
+| Problem Statement ID | HLT-WEB-16 |
+| Project Name | ScholarGuide AI |
+| Team Name | AIchemist |
+| Domain | Education Technology / Student Support |
+| Project Type | Web Application |
 
 ---
 
@@ -63,61 +58,51 @@ The platform allows students to:
 ## ✨ Key Features
 
 ### 📚 Scholarship Discovery
-
 Browse scholarship opportunities with search, filters, detailed information, and sorting options.
 
 ### 🎯 Eligibility Checker
-
 Compare student profile details against listed scholarship criteria and understand which conditions match, mismatch, or require more information.
 
 ### 🧑‍🎓 Personalized Student Profile
-
 Maintain academic, personal, domicile, and financial information to support profile-based opportunity matching.
 
 ### 🔍 Relevant Opportunities
-
 View a shortlist of scholarships that pass the current eligibility matching rules.
 
 ### 📄 Document Checklist
-
 Organize commonly required scholarship documents and manage document uploads through private storage.
 
 ### 📌 Application Tracker
-
 Track personal application progress through statuses such as Planning, In Progress, Submitted, Under Review, Selected, and Not Selected.
 
 ### ❤️ Saved Scholarships
-
 Bookmark interesting opportunities and revisit them whenever needed.
 
 ### 📊 Student Dashboard
-
 Access scholarship statistics, profile completion, saved opportunities, application progress, and useful shortcuts from one workspace.
 
 ### 🌐 User Authentication
-
 Student accounts and personalized records are managed using Supabase Authentication and database access policies.
 
 ### 🎨 Responsive Student Experience
-
 A clean, modern white-and-blue interface designed to make scholarship discovery and student workflows easier to navigate.
 
 ---
 
 ## 🛠️ Tech Stack
 
-| Technology                  | Purpose                              |
-| --------------------------- | ------------------------------------ |
-| HTML5                       | Website structure                    |
-| CSS3                        | Styling, layout, responsive UI       |
-| Vanilla JavaScript          | Frontend logic and interactions      |
-| JavaScript ES Modules       | Modular frontend architecture        |
-| Supabase Auth               | User authentication                  |
-| Supabase PostgreSQL         | Database and student records         |
-| PostgREST                   | Database API access                  |
+| Technology | Purpose |
+|---|---|
+| HTML5 | Website structure |
+| CSS3 | Styling, layout, responsive UI |
+| Vanilla JavaScript | Frontend logic and interactions |
+| JavaScript ES Modules | Modular frontend architecture |
+| Supabase Auth | User authentication |
+| Supabase PostgreSQL | Database and student records |
+| PostgREST | Database API access |
 | Supabase Row Level Security | User-specific data access protection |
-| Supabase Storage            | Private student document storage     |
-| Google Gemini Integration   | Planned AI-powered assistance        |
+| Supabase Storage | Private student document storage |
+| Google Gemini Integration | Planned AI-powered assistance |
 
 ## 🏗️ Project Architecture
 
@@ -175,7 +160,7 @@ The intention is to keep personal student records accessible only to the appropr
 
 **Project Screenshots and Demo Video:** Coming soon.
 
-\<!-- Add your deployed website or demo video link here when available -->
+https://hackathon-project12-five.vercel.app/
 
 ## 🏆 Hackathon Participation
 
@@ -209,19 +194,15 @@ Some features and data require further development and verification.
 
 ## 👨‍💻 Team AIchemist
 
-**Hackathon:** HyperLearningTech
-**Problem Statement:** HLT-WEB-16
+**Hackathon:** HyperLearningTech  
+**Problem Statement:** HLT-WEB-16  
 **Project:** ScholarGuide AI
 
 Building technology-driven solutions to real-world student challenges.
 
 ---
 
-\<p align="center">
-&#x20; \<b>ScholarGuide AI\</b>\<br/>
-&#x20; Discover Opportunities. Understand Eligibility. Move Forward.
-\</p>
+### ScholarGuide AI
+**Discover Opportunities. Understand Eligibility. Move Forward.**
 
-\<p align="center">
-&#x20; Built with 💙 by Team AIchemist
-\</p>
+Built with 💙 by Team AIchemist
